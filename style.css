@@ -2,6 +2,51 @@ html, body {
   margin: 0;
   padding: 0;
 }
+
 canvas {
   display: block;
+  background-color: purple;
 }
+
+p{
+  color:pink;
+  font-family:'Franklin Gothic Medium', serif;
+  text-align: center;
+}
+
+img{
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  height: auto;
+}
+
+img.cat image{
+  width:30px;
+  height:auto;
+}
+
+li:hover{
+  background-color: lightcyan;
+  color: blue;
+}
+
+#cat-image {
+  position: absolute;
+  text-align: center;
+  width:30px;
+  height:auto;
+}
+
+
+/* This is how you make a comment */
+
+/*
+TYPES OF SELECTORS
+Element selectors: p, h1, h2
+ID selectors: #id-name
+Class selectors: .class-name
+Attribute selectors: img["src"]
+Pseudo-class selectors: a:hover
+*/

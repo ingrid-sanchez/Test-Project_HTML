@@ -1,9 +1,18 @@
 function setup() {
-  createCanvas(400, 400);
+  createCanvas(window.innerWidth, 400);
+  background (220);
 }
 
 function draw() {
-background (220);
 rect (200,200,50,50); //height, width, x, y
 
 }
+
+$(document).mousemove(function(e) {
+  $("#cat-image").css({
+    left: e.pageX,
+    top: e.pageY
+  });
+});
+
+//This is how you make comments in js//
